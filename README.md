@@ -258,15 +258,6 @@ Detalles de la implementación:
 | `outputs/tables/resultados_practica10.xlsx` | Hojas: Resumen estadístico, Resultados experimentales (muestras), Parámetros, Aceptación-rechazo, Comparación tamaños de muestra |
 | `outputs/reports/informe_practica10.md` | Informe: introducción, objetivos, modelos, parámetros, metodología, resultados, interpretación, aplicaciones, conclusiones y preguntas de control |
 
-### Capturas
-
-| Panel de las nueve distribuciones |
-|---|
-| ![Panel](Simulacion_DistribucionesDeProbabilidad/outputs/graphs/panel_distribuciones.png) |
-
-| Convergencia de la media | Error relativo frente a n |
-|---|---|
-| ![Convergencia](Simulacion_DistribucionesDeProbabilidad/outputs/graphs/convergencia_media.png) | ![Error](Simulacion_DistribucionesDeProbabilidad/outputs/graphs/convergencia_error_relativo.png) |
 
 ## Limitaciones
 
@@ -275,6 +266,4 @@ Detalles de la implementación:
 - **Dependencia de la semilla:** los resultados cambian con la semilla. Que el error disminuya al aumentar n es una tendencia, no una garantía en cada paso.
 - **Ventanas de gráficos:** mostrarlas requiere un entorno gráfico (Tkinter). Sin él, el programa avisa y deja los PNG guardados.
 
-### Autor
 
-**Anthony Yaguana**
